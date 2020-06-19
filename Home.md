@@ -1,4 +1,4 @@
-## Quick start
+# Quick start
 Azure Functions are great! However, it is pretty difficult to get JWT authentication working on it. I've created this project to make it easier to migrate to serverless aplications (until Microsoft finds a better solution). Feel free to contribute!
 
 # Make the arrangements
